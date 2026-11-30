@@ -1,0 +1,2 @@
+Dataset,Sumber_URL,File_Lokal,SHA256_Checksum
+IBM HR Analytics Employee Attrition,https://raw.githubusercontent.com/shantanu1109/IBM-HR-Analytics-Employee-Attrition-and-Performance-Prediction/main/DATASET/IBM-HR-Analytics-Employee-Attrition-and-Performance-Revised.csv,data/raw/WA_Fn-UseC_-HR-Employee-Attrition.csv,ab8858b19f71bfdf978b354ce59fa1e80e7841e6c794cf2b1d53d4566a33f539
