@@ -1,0 +1,12 @@
+{
+  "dataset": "data/processed/hr_attrition_cleaned.csv",
+  "rows": 1470,
+  "seed": 42,
+  "cv_folds": 5,
+  "best_model": "XGBoost",
+  "thresholds": {
+    "Logistic Regression": 0.805,
+    "Random Forest": 0.5816,
+    "XGBoost": 0.5583
+  }
+}
